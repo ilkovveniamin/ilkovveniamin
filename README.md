@@ -6,26 +6,6 @@ Hey there 👋
 
 I’m Veniamin, a passionate Java backend developer who loves building scalable, reliable, and secure applications. I focus on crafting clean architecture, efficient APIs, and seamless integrations that power real-world products. My goal is to turn complex business logic into elegant, maintainable backend solutions that just work.
 
-## My Projects
-- #### [Bank_REST](https://github.com/venyaka/Bank_REST) - template for the banking backend
-
-
-## GitHub Stats
-
-<br>
-
-<a href="https://github.com/ilkovveniamin">
-  <img align="center" style="margin:0.5rem" 
-       src="https://github-readme-stats-teal-nine-55.vercel.app/api/top-langs/?username=ilkovveniamin&hide=html,css&title_color=ffffff&text_color=c9cacc&icon_color=007ACC&bg_color=0A192F" />
-</a>
-
-<a href="https://github.com/ilkovveniamin">
-  <img align="center" style="margin:0.5rem" 
-       src="https://github-readme-stats-teal-nine-55.vercel.app/api?username=ilkovveniamin&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=007ACC&bg_color=0A192F" 
-       alt="Veniamin's GitHub Stats" />
-</a>
-
-
 <br>
 
 ## My Skills
